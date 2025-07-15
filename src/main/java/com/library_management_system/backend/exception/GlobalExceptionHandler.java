@@ -44,7 +44,7 @@ public class GlobalExceptionHandler {
         Map<String, Object> errorBody = new HashMap<>();
         errorBody.put("code", 400);
         errorBody.put("message", ex.getMessage());
-        return new ResponseEntity<>(errorBody, HttpStatus.BAD_REQUEST);git init
+        return new ResponseEntity<>(errorBody, HttpStatus.BAD_REQUEST);
     }
 
 }
